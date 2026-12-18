@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager - My Tasks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="tasks">
+  <header class="topbar">
+    <h1>My Tasks</h1>
+    <div>
+      <span id="userName"></span>
+      <button id="logoutBtn" class="small">Logout</button>
+    </div>
+  </header>
+
+  <main class="wide">
+    <p id="message" class="message"></p>
+
+    <section class="card">
+      <h2 id="formTitle">Add a task</h2>
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Title" maxlength="120" required>
+        <textarea id="description" placeholder="Description (optional)" maxlength="2000"></textarea>
+        <select id="status">
+          <option value="pending">Pending</option>
+          <option value="in-progress">In progress</option>
+          <option value="completed">Completed</option>
+        </select>
+        <input type="date" id="dueDate">
+        <button type="submit" id="saveBtn">Add task</button>
+        <button type="button" id="cancelBtn" class="small hidden">Cancel edit</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="filters">
+        <input type="text" id="search" placeholder="Search tasks...">
+        <select id="filterStatus">
+          <option value="">All statuses</option>
+          <option value="pending">Pending</option>
+          <option value="in-progress">In progress</option>
+          <option value="completed">Completed</option>
+        </select>
+        <select id="sortBy">
+          <option value="createdAt">Created</option>
+          <option value="updatedAt">Updated</option>
+          <option value="title">Title</option>
+          <option value="dueDate">Due date</option>
+          <option value="status">Status</option>
+        </select>
+        <select id="order">
+          <option value="desc">Newest first</option>
+          <option value="asc">Oldest first</option>
+        </select>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <div class="pager">
+        <button id="prevBtn" class="small">Previous</button>
+        <span id="pageInfo"></span>
+        <button id="nextBtn" class="small">Next</button>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
