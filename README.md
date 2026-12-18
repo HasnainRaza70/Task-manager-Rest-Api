@@ -41,3 +41,5 @@ Task routes and `/api/auth/me` need the header `Authorization: Bearer <token>`.
 Set `TEST_MONGO_URI` to use another one (never a database you want to keep).
 
 For manual testing, import `postman/collection.json` into Postman. Run Register first; it saves the token.
+# Front End
+plain HTML ,CSS and JAvascript: index.html for login and register ,tasks.html for tasks. run the backend, then open index.html with go live extension.
