@@ -1,5 +1,5 @@
 // Change this if your backend runs on a different port.
-const API = 'http://localhost:5000/api';
+const API = '/api';
 
 // ---------- helpers ----------
 function getToken() { return localStorage.getItem('token'); }
